@@ -1,0 +1,10 @@
+x := 10
+? x > 30 =>
+    >> "not big enough"
+
+? x > 30 =>
+    >> "should not run"
+ 
+? 100 > 30 =>
+    >> "big number"
+
